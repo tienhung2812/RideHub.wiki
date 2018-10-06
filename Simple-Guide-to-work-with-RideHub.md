@@ -3,7 +3,28 @@
 ```bash
 $ git clone https://github.com/tienhung2812/RideHub.git
 ```
-### 2) Update changes by pushing to GitHub
+
+### 2) Try to run the code!
+We found out that you may not be able to run ReactJS App.
+
+```bash
+<your path>/RideHub/front-end/ride-hub/$ npm start
+> react-scripts start
+sh: 1: react-scripts: not found
+npm ERR! Linux 4.15.0-34-generic
+.....
+.....
+.....
+```
+then try to issue the command
+```bash
+# Remove the node_modules folder
+$ rm -rf node_modules
+# Then try to resinstall node_modules again by
+$ npm install
+
+```
+### 3) Update changes by pushing to GitHub
 ```bash
 # This add entire files to push to GitHub
 $ git add .
@@ -13,7 +34,7 @@ $ git commit -m "Some Useful information here"
 $ git push origin master
 ```
 
-### 3) To Get Updates
+### 4) To Get Updates
 ```bash
 $ git pull 
 ```
