@@ -7,7 +7,7 @@ trong body của request
 
 {
 	"username":"john",
-	"password":"123456"
+	"password": ~"123456"~ "hashvalue"
 }
 
 ### Đăng kí
@@ -17,7 +17,7 @@ trong body của request
 
 {
 	"username":"john",
-	"password":"123456"
+	"password": ~"123456"~ "hashvalue"
 }
 
 ### Logout
