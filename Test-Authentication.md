@@ -1,7 +1,10 @@
 ### Đăng nhập 
+
 POST http://ride-hub.herokuapp.com/api/login
+
 Gửi JSON
 trong body của request
+
 {
 	"username":"john",
 	"password":"123456"
@@ -11,6 +14,7 @@ trong body của request
 POST https://ride-hub.herokuapp.com/api/signup
 Gửi JSON
 trong body của request
+
 {
 	"username":"john",
 	"password":"123456"
